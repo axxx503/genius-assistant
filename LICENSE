@@ -1,0 +1,18 @@
+MIT License (Public Directory & Link Index Only)
+
+Copyright (c) 2026 axxx503
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the public directory, documentation, and link index files in this repository
+("the Index"), to deal in the Index without restriction, including without
+limitation the rights to use, copy, modify, and distribute the Index, subject
+to the following conditions:
+
+1. Commercial Product Exclusion:
+   **Genius Assistant Pro** is a separate, proprietary commercial software
+   product (All Rights Reserved) and is NOT included in this public repository.
+
+2. Upstream Open-Source Projects:
+   All external projects linked in `registry.json`, `README.md`, and
+   `ECOSYSTEM.md` belong to their respective authors and remain governed by
+   their original open-source licenses.

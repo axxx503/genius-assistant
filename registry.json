@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "version": "1.0.0",
+  "hub_url": "https://github.com/axxx503/genius-assistant",
+  "raw_base": "https://raw.githubusercontent.com/axxx503/genius-assistant/main/",
+  "modules": [
+    {
+      "id": "craft-launcher",
+      "name": "ArtCraft Launcher / Suite",
+      "author": "storytold",
+      "upstream_url": "https://github.com/storytold/craft-launcher",
+      "clone_url": "https://github.com/storytold/craft-launcher.git",
+      "folder": "storytold__craft-launcher",
+      "license": "MIT / Apache-2.0",
+      "category": "suite",
+      "required": true,
+      "default_install": true,
+      "description": "Unified desktop launcher and craft-ai-mcp bridge for the ArtCraft creative suite (EffectCraft, PhotoCraft, FilmCraft, VectorCraft, SoundCraft, AniCraft).",
+      "tags": [
+        "artcraft",
+        "launcher",
+        "mcp",
+        "suite"
+      ]
+    },
+    {
+      "id": "effectcraft",
+      "name": "EffectCraft",
+      "author": "storytold",
+      "upstream_url": "https://github.com/storytold/effectcraft",
+      "clone_url": "https://github.com/storytold/effectcraft.git",
+      "folder": "storytold__effectcraft",
+      "license": "MIT / Apache-2.0",
+      "category": "motion-graphics",
+      "required": true,
+      "default_install": true,
+      "description": "Primary non-destructive motion graphics, compositing, VFX, and 3D layer engine using native .ecproj JSON projects and effectcraft-cli.",
+      "tags": [
+        "effectcraft",
+        "ecproj",
+        "motion",
+        "vfx",
+        "compositing"
+      ]
+    },
+    {
+      "id": "artcraft-skills",
+      "name": "ArtCraft Skills",
+      "author": "midasmatterhorn",
+      "upstream_url": "https://github.com/midasmatterhorn/artcraft-skills",
+      "clone_url": "https://github.com/midasmatterhorn/artcraft-skills.git",
+      "folder": "midasmatterhorn__artcraft-skills",
+      "license": "MIT",
+      "category": "skills",
+      "required": true,
+      "default_install": true,
+      "description": "20 specialized AI agent skills for EffectCraft, PhotoCraft, FilmCraft, VectorCraft, SoundCraft, AniCraft, and the rest of the ArtCraft suite.",
+      "tags": [
+        "skills",
+        "artcraft",
+        "photocraft",
+        "filmcraft",
+        "soundcraft"
+      ]
+    },
+    {
+      "id": "habibi-tts",
+      "name": "Habibi-TTS",
+      "author": "SWivid",
+      "upstream_url": "https://github.com/SWivid/Habibi-TTS",
+      "clone_url": "https://github.com/SWivid/Habibi-TTS.git",
+      "folder": "SWivid__Habibi-TTS",
+      "license": "MIT (code) / Apache-2.0 (MSA & standalone dialects) / CC-BY-NC-SA-4.0 (Unified, SAU, UAE)",
+      "category": "voiceover",
+      "required": true,
+      "default_install": true,
+      "description": "Primary realistic Arabic speech synthesis engine (MSA mode) with CUDA GPU acceleration for pure Arabic voiceovers.",
+      "tags": [
+        "tts",
+        "arabic",
+        "msa",
+        "voiceover",
+        "cuda"
+      ]
+    },
+    {
+      "id": "qwen3-tts-arabic",
+      "name": "Qwen3-TTS Streaming Arabic",
+      "author": "VadzimBelski-ScienceSoft",
+      "upstream_url": "https://github.com/VadzimBelski-ScienceSoft/Qwen3-TTS-streaming-arabic",
+      "clone_url": "https://github.com/VadzimBelski-ScienceSoft/Qwen3-TTS-streaming-arabic.git",
+      "folder": "VadzimBelski-ScienceSoft__Qwen3-TTS-streaming-arabic",
+      "license": "Apache-2.0",
+      "category": "voiceover",
+      "required": true,
+      "default_install": true,
+      "description": "Primary bilingual Arabic + English technical speech synthesis engine for scripts containing English software names and technical terms.",
+      "tags": [
+        "tts",
+        "arabic",
+        "bilingual",
+        "qwen3",
+        "voiceover"
+      ]
+    },
+    {
+      "id": "bang-motion",
+      "name": "Bang Motion",
+      "author": "bangtutorial",
+      "upstream_url": "https://github.com/bangtutorial/bang-motion",
+      "clone_url": "https://github.com/bangtutorial/bang-motion.git",
+      "folder": "bangtutorial__bang-motion",
+      "license": "MIT",
+      "category": "optional-code-engine",
+      "required": false,
+      "default_install": false,
+      "description": "Optional secondary code-driven cinematic HTML + CSS + GSAP + Three.js motion graphics engine.",
+      "tags": [
+        "gsap",
+        "threejs",
+        "html",
+        "motion",
+        "optional"
+      ]
+    },
+    {
+      "id": "claude-drawing-skill",
+      "name": "Claude Drawing Skill",
+      "author": "cloveric",
+      "upstream_url": "https://github.com/cloveric/claude-drawing-skill",
+      "clone_url": "https://github.com/cloveric/claude-drawing-skill.git",
+      "folder": "cloveric__claude-drawing-skill",
+      "license": "MIT",
+      "category": "optional-code-engine",
+      "required": false,
+      "default_install": false,
+      "description": "Optional secondary Python/Pillow procedural illustration and diagram generator.",
+      "tags": [
+        "drawing",
+        "python",
+        "pillow",
+        "illustration",
+        "optional"
+      ]
+    },
+    {
+      "id": "unlimited-svg",
+      "name": "Baidu Unlimited-SVG",
+      "author": "baidu",
+      "upstream_url": "https://github.com/baidu/Unlimited-SVG",
+      "clone_url": "https://github.com/baidu/Unlimited-SVG.git",
+      "folder": "baidu__Unlimited-SVG",
+      "license": "MIT",
+      "category": "optional-vector-tool",
+      "required": false,
+      "default_install": false,
+      "description": "Optional post-generation raster-to-SVG complement that converts PNG/JPG images, logos, and icons into clean scalable SVG vectors for lossless animation in EffectCraft and Bang Motion (complements rather than replaces image generation).",
+      "tags": [
+        "svg",
+        "vectorize",
+        "baidu",
+        "png-to-svg",
+        "optional"
+      ]
+    },
+    {
+      "id": "explainer-video-topic",
+      "name": "GitHub Explainer-Video Ecosystem",
+      "author": "GitHub Community",
+      "upstream_url": "https://github.com/topics/explainer-video",
+      "install_type": "topic_index",
+      "license": "Various (MIT / Apache-2.0)",
+      "category": "optional-reference",
+      "required": false,
+      "default_install": false,
+      "description": "Extended reference index of 400+ open-source explainer video tools, Remotion templates, Manim, Blender, and stickman directors.",
+      "tags": [
+        "explainer-video",
+        "remotion",
+        "manim",
+        "blender",
+        "reference"
+      ]
+    }
+  ]
+}

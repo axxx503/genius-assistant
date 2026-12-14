@@ -1,0 +1,17 @@
+{
+  "id": "example-module-id",
+  "name": "Example Upstream Module",
+  "author": "upstream-owner",
+  "upstream_url": "https://github.com/upstream-owner/example-module",
+  "clone_url": "https://github.com/upstream-owner/example-module.git",
+  "folder": "upstream-owner__example-module",
+  "license": "MIT",
+  "category": "optional-module",
+  "required": false,
+  "default_install": false,
+  "description": "Describe what this upstream tool does and its practical role.",
+  "tags": [
+    "example",
+    "module"
+  ]
+}
