@@ -40,7 +40,7 @@ However, if you want to skip weeks of trial, error, and manual tuning and use **
 ## Core Experience: Like a Human Editor & Designer Sitting Right Next to You
 
 - **Live Open-App Co-Editing (Never a Silent Black Box):** Instead of quietly generating flat files in the background, Genius Assistant Pro opens the dedicated **ArtCraft** desktop application (`EffectCraft` for video & motion graphics, `PhotoCraft` for images & visual design, and the rest of the ArtCraft suite for editing, vector art, 2D animation, and audio), creates a clearly named native project for your topic, and builds every layer, timeline, text element, icon, and effect **live in front of you** — so you can tweak manually or request incremental changes on the same open project without starting over.
-- **SFX-Focused Audio Discipline:** Keeps **Sound Effects (`SFX`)** fully enabled as an essential part of scene quality, removes any background-music option or prompt from the user workflow, and isolates any independent AI-generated music onto a separate side track unrelated to the user's prompt.
+- **Smart Real SFX & Audio Discipline:** Keeps **Sound Effects (`SFX`)** fully enabled with copyright-safe `CC0` audio discovery, optional AI audio evaluation, and frame-accurate placement on non-destructive **EffectCraft** layers — while removing any background-music option or prompt from the user workflow and isolating any independent AI-generated music onto a separate side track unrelated to the user's prompt.
 - **Practical Production Polish:** Built-in support for native ArtCraft icons, shapes, and emojis, crisp programmatic QR codes (defaulting promotional showcases to GitHub without pressuring viewers), and seamless switching between Arabic, English, and bilingual workflows.
 - **Cloud & Local AI Compatibility:** Works smoothly with both **Local AI** and **Cloud AI** assistants (a stronger cloud subscription delivers noticeably faster, more stable multi-step execution).
 - **Live Upstream Sync:** Automatically stays up to date with the verified open-source tools curated in this public repository.
@@ -49,19 +49,20 @@ However, if you want to skip weeks of trial, error, and manual tuning and use **
 
 ## How Much Does This Project Save You?
 
-Creators routinely pay **$85–$180+ every month** across separate subscriptions for motion graphics, photo/vector design, AI voiceovers, raster-to-SVG conversion, and asset tools. Here is the side-by-side comparison:
+Creators routinely pay **$100–$210+ every month** across separate subscriptions for motion graphics, photo/vector design, AI voiceovers, paid SFX libraries, raster-to-SVG conversion, and asset tools. Here is the side-by-side comparison:
 
 | Function / Tool | Typical Commercial Subscriptions | Open-Source Foundation | Genius Assistant Pro |
 | :--- | :--- | :--- | :--- |
 | **Motion Graphics & Video Editing** | ~$23–$36/mo (After Effects / Premiere Pro) | `$0` (EffectCraft & FilmCraft) | Included |
 | **Photo Editing & Vector Design** | ~$20–$35/mo (Photoshop / Illustrator) | `$0` (PhotoCraft & VectorCraft) | Included |
 | **Arabic & Bilingual AI Voiceover** | ~$22–$99/mo (ElevenLabs / cloud TTS) | `$0` (Habibi-TTS & Qwen3-TTS Arabic) | Included |
+| **Sound Effects Libraries (SFX)** | ~$15–$30/mo (Epidemic Sound / Artlist SFX / Envato) | `$0` (Openverse CC0 API + Earshot + Real SFX) | Included |
 | **Raster-to-SVG Vectorization** | ~$10–$20/mo (Vectorizer.ai / paid converters) | `$0` (Baidu Unlimited-SVG — Optional) | Included |
 | **Procedural Illustrations & Assets** | ~$10–$20/mo (Design / illustration subscriptions) | `$0` (Claude Drawing Skill) | Included |
 | **Ready-to-Use Co-Editing & Integration** | Weeks of manual setup & troubleshooting | Manual DIY configuration | **`$10` one-time** (lifetime unlimited use) |
 
 > [!NOTE]
-> **Annual Savings:** Replace **$1,020–$2,160+/year** in recurring software subscriptions with a `$0` open-source foundation — or unlock the complete, pre-tuned **Genius Assistant Pro** package for **`$10` once, forever**.
+> **Annual Savings:** Replace **$1,200–$2,520+/year** in recurring software & SFX subscriptions with a `$0` open-source foundation — or unlock the complete, pre-tuned **Genius Assistant Pro** package for **`$10` once, forever**.
 
 ---
 
@@ -79,6 +80,9 @@ All external projects below remain hosted at their official repositories under t
 | **Bang Motion** *(Optional)* | `bangtutorial` | [bang-motion](https://github.com/bangtutorial/bang-motion) | Code-driven HTML / CSS / GSAP / Three.js motion | `MIT` |
 | **Claude Drawing Skill** *(Optional)* | `cloveric` | [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) | Procedural Python / Pillow illustration generator | `MIT` |
 | **Baidu Unlimited-SVG** *(Optional)* | `baidu` | [Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Post-generation raster-to-SVG complement converting PNG/JPG, logos & icons into scalable SVG vectors for EffectCraft & Bang Motion | `MIT` |
+| **Openverse Audio API** *(API Only)* | `WordPress` | [openverse](https://github.com/WordPress/openverse) | REST API search for copyright-safe public-domain (`CC0`) sound effects without local cloning | `MIT` / `CC0` filter |
+| **Earshot** *(Optional)* | `Leonxlnx` | [earshot](https://github.com/Leonxlnx/earshot) | Audio evaluation, ranking, comparison & procedural SFX toolkit (optional `[listen]` extra uses local CLAP/AudioSet models) | `MIT` |
+| **Clipwing Real SFX** *(Optional Ref)* | `Clipwing` | [skills/real-sfx](https://github.com/Clipwing/skills/tree/main/skills/real-sfx) | External reference for frame-accurate SFX placement & cue verification (adapted for VO + SFX only) | `No explicit LICENSE` (check upstream; `uisfx` is `CC0`) |
 | **Explainer-Video Topic** *(Ref)* | Community | [explainer-video](https://github.com/topics/explainer-video) | Curated GitHub topic of open-source explainer tools | Various |
 
 Browse the full categorized directory in [`ECOSYSTEM.md`](ECOSYSTEM.md).

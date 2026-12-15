@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "hub_url": "https://github.com/axxx503/genius-assistant",
   "raw_base": "https://raw.githubusercontent.com/axxx503/genius-assistant/main/",
   "modules": [
@@ -161,6 +161,70 @@
         "baidu",
         "png-to-svg",
         "optional"
+      ]
+    },
+    {
+      "id": "openverse-sfx-api",
+      "name": "Openverse Audio API (CC0 SFX)",
+      "author": "WordPress",
+      "upstream_url": "https://github.com/WordPress/openverse",
+      "api_endpoint": "https://api.openverse.org/v1/audio/",
+      "default_license_filter": "cc0",
+      "install_type": "api_only",
+      "license": "MIT (code) / CC0 (default audio filter)",
+      "category": "real-sfx-audio-sync",
+      "required": false,
+      "default_install": false,
+      "description": "API-only public-domain sound-effects search engine (never cloned locally; queried via REST API with license=cc0 by default to protect videos from YouTube copyright or attribution claims).",
+      "tags": [
+        "sfx",
+        "openverse",
+        "cc0",
+        "api",
+        "audio-search",
+        "sound-effects"
+      ]
+    },
+    {
+      "id": "earshot",
+      "name": "Earshot (Optional SFX Evaluation & Synthesis)",
+      "author": "Leonxlnx",
+      "upstream_url": "https://github.com/Leonxlnx/earshot",
+      "clone_url": "https://github.com/Leonxlnx/earshot.git",
+      "folder": "Leonxlnx__earshot",
+      "license": "MIT",
+      "category": "real-sfx-audio-sync",
+      "required": false,
+      "default_install": false,
+      "description": "Optional AI-agent SFX toolkit for evaluating, ranking, comparing, and synthesizing sound effects (CPU base synth; optional [listen] extra loads CLAP/AudioSet models via torch/transformers/librosa).",
+      "tags": [
+        "sfx",
+        "earshot",
+        "audio-evaluation",
+        "clap",
+        "optional",
+        "sound-effects"
+      ]
+    },
+    {
+      "id": "clipwing-real-sfx",
+      "name": "Clipwing Real SFX (Optional Reference)",
+      "author": "Clipwing",
+      "upstream_url": "https://github.com/Clipwing/skills/tree/main/skills/real-sfx",
+      "clone_url": "https://github.com/Clipwing/skills.git",
+      "folder": "Clipwing__skills",
+      "license": "No explicit LICENSE file (All Rights Reserved — review upstream terms; bundled uisfx pack is CC0)",
+      "category": "real-sfx-audio-sync",
+      "required": false,
+      "default_install": false,
+      "description": "Optional external reference for frame-accurate real SFX cue alignment and verification (adapted strictly for VO + SFX only without background music inside non-destructive EffectCraft layers).",
+      "tags": [
+        "sfx",
+        "real-sfx",
+        "frame-sync",
+        "timeline",
+        "optional",
+        "reference"
       ]
     },
     {

@@ -18,6 +18,22 @@ This directory catalogs all official open-source repositories referenced by **Ge
 
 ---
 
+## Real SFX & Audio Sync (VO + SFX Only — Zero BGM)
+
+This optional 3-stage pipeline brings copyright-safe, frame-accurate sound design into non-destructive **EffectCraft** timelines while strictly maintaining the **VO + SFX only** rule (no background music):
+
+1. **Discover CC0 SFX via API (`WordPress/openverse`):** Search public-domain (`CC0`) real sound effects directly through the Openverse REST API without cloning the monorepo, protecting creator videos from YouTube copyright claims or attribution requirements.
+2. **Evaluate & Select Best Candidate (`Leonxlnx/earshot` — Optional):** Compare, rank, and inspect candidate SFX clips (or synthesize missing UI/foley cues) using Earshot's evaluation toolkit.
+3. **Frame-Accurate Timeline Placement (`Clipwing/skills` — Optional Reference):** Align selected SFX hits to exact animation keyframes on independent non-destructive audio layers in **EffectCraft** (strictly adapted for **VO + SFX only**, never adding background music).
+
+| Project | Author / Source | Official Repository | Practical Role | License |
+| :--- | :--- | :--- | :--- | :--- |
+| **Openverse Audio API** *(API Only)* | `WordPress` | [openverse](https://github.com/WordPress/openverse) | REST API search for public-domain (`CC0`) sound effects without local cloning | `MIT` (code) / `CC0` (audio filter) |
+| **Earshot** *(Optional)* | `Leonxlnx` | [earshot](https://github.com/Leonxlnx/earshot) | Audio evaluation, ranking, comparison & procedural SFX toolkit (optional `[listen]` extra uses local CLAP/AudioSet models) | `MIT` |
+| **Clipwing Real SFX** *(Optional Ref)* | `Clipwing` | [skills/real-sfx](https://github.com/Clipwing/skills/tree/main/skills/real-sfx) | External reference for frame-accurate SFX cue alignment & verification (VO + SFX only) | `No explicit LICENSE` (check upstream; bundled `uisfx` is `CC0`) |
+
+---
+
 ## Optional Modules & Reference Indexes
 
 | Project | Author / Source | Official Repository | Practical Role | License |
