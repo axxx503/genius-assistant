@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "hub_url": "https://github.com/axxx503/genius-assistant",
   "raw_base": "https://raw.githubusercontent.com/axxx503/genius-assistant/main/",
   "pro_release": {
-    "latest_version": "2.2.0",
+    "latest_version": "2.3.0",
     "release_date": "2026-12-16",
     "download_url": "https://app.gumroad.com/library",
     "product_url": "https://mystique5061.gumroad.com/l/genius-assistant",
     "highlights_ar": [
+      "تكامل اختياري متكامل مع Rigby2D للتحريك العظمي ثنائي الأبعاد (AutoRig من PSD/SVG، تدوير 2.5D، مزامنة الشفاه، وتصدير WebM شفاف أو PNG إلى طبقات EffectCraft المستقلة).",
       "حلقة الإنتاج والتدقيق الذاتي الذكية من 5 مراحل: كتابة النص، تقييم الانتشار قبل المونتاج، بوابة الموافقة الإجبارية، المونتاج الحي، ثم المراجعة النهائية مع التغذية الراجعة الذاتية وخيار الحل الأوتوماتيكي الشامل.",
-      "مقارنة تلقائية بين تقييم النص قبل المونتاج والتقييم النهائي بعد الإنتاج عبر محرك تحليل الانتشار الموحّد.",
       "تجربة محادثة كاملة عبر الشات مع التحديث الذاتي الخلفي الصامت مدى الحياة."
     ],
     "highlights_en": [
+      "Seamless optional Rigby2D 2D skeletal animation integration (PSD/SVG AutoRig, 2.5D head/body turns, viseme lip-sync, and transparent WebM/PNG export onto independent EffectCraft layers).",
       "5-Phase Smart Production & Self-Improvement Loop: Script Writing, Pre-Edit Virality Rating, Mandatory Go/No-Go Gate, Live ArtCraft Editing, and End-to-End Final Audit with Self-Feedback and Full Auto-Fix.",
-      "Automatic Pre-Edit vs Final Render score comparison powered by the Unified Virality Analyzer.",
       "Zero-Terminal Chat-First experience with silent automatic lifetime updates."
     ]
   },
@@ -283,6 +283,30 @@
         "social-metrics",
         "optional",
         "reference"
+      ]
+    },
+    {
+      "id": "rigby2d",
+      "name": "Rigby2D (Optional 2D Skeletal Animation & AutoRig)",
+      "author": "jaisurya-dev-art",
+      "upstream_url": "https://github.com/jaisurya-dev-art/rigby2d",
+      "clone_url": "https://github.com/jaisurya-dev-art/rigby2d.git",
+      "folder": "jaisurya-dev-art__rigby2d",
+      "license": "MIT OR Apache-2.0",
+      "category": "optional-2d-rigging",
+      "required": false,
+      "default_install": false,
+      "description": "Optional open-source 2D skeletal animation suite (AutoRig from layered PSD/SVG/Aseprite, 2.5D turn deformers, IK/physics constraints, viseme lip-sync, built-in MCP server & CLI) exporting transparent WebM/PNG sequences onto independent non-destructive EffectCraft layers.",
+      "tags": [
+        "rigby2d",
+        "2d-animation",
+        "skeletal-rigging",
+        "autorig",
+        "psd",
+        "svg",
+        "webm-alpha",
+        "mcp",
+        "optional"
       ]
     },
     {

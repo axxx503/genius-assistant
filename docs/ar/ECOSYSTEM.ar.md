@@ -52,4 +52,5 @@
 | Bang Motion (اختياري) | `bangtutorial` | [bang-motion](https://github.com/bangtutorial/bang-motion) | محرك موشن ويب برمجي بـ HTML و CSS و GSAP و Three.js | `MIT` |
 | Claude Drawing Skill (اختياري) | `cloveric` | [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) | أداة رسم توضيحي برمجية بـ Python و Pillow | `MIT` |
 | Baidu Unlimited-SVG (اختياري) | `baidu` | [Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | أداة مكملة بعد التوليد البصري لتحويل الصور النقطية (PNG/JPG) والشعارات والأيقونات إلى ملفات فيكتور SVG نظيفة قابلة للتكبير والتحريك داخل EffectCraft و Bang Motion (وليست بديلاً كاملاً عن أدوات توليد الصور) | `MIT` |
+| Rigby2D (اختياري) | `jaisurya-dev-art` | [rigby2d](https://github.com/jaisurya-dev-art/rigby2d) | تحريك عظمي ثنائي الأبعاد للشخصيات والعناصر (AutoRig من PSD/SVG، تدوير 2.5D، فيزياء، مزامنة شفاه، وخادم MCP) مع تصدير WebM شفاف أو PNG لطبقات EffectCraft المستقلة | `MIT OR Apache-2.0` |
 | مكتبة explainer-video (مرجع) | مجتمع GitHub | [explainer-video](https://github.com/topics/explainer-video) | فهرس مشاريع الفيديو التوضيحي مفتوحة المصدر | رخص متعددة |
