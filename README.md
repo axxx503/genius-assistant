@@ -13,7 +13,7 @@
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/Index%20License-MIT-2563EB?style=for-the-badge" alt="Index License MIT" /></a>
     <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Genius%20Assistant%20Pro-%2410%20One--Time-10B981?style=for-the-badge" alt="Genius Assistant Pro $10 One-Time" /></a>
-    <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Latest%20Pro%20Release-v2.5.0-0F766E?style=for-the-badge" alt="Latest Pro Release v2.5.0" /></a>
+    <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Latest%20Pro%20Release-v2.6.0-0F766E?style=for-the-badge" alt="Latest Pro Release v2.6.0" /></a>
     <a href="https://github.com/axxx503/genius-assistant"><img src="https://img.shields.io/badge/GitHub-Public%20Index-111827?style=for-the-badge&logo=github" alt="Official GitHub Repository" /></a>
   </p>
 
@@ -44,7 +44,7 @@ However, if you want to skip weeks of trial, error, and manual tuning and use **
 - **Smart Real SFX & Audio Discipline:** Keeps **Sound Effects (`SFX`)** fully enabled with copyright-safe `CC0` audio discovery, optional AI audio evaluation, and frame-accurate placement on non-destructive **EffectCraft** layers — while removing any background-music option or prompt from the user workflow and isolating any independent AI-generated music onto a separate side track unrelated to the user's prompt.
 - **Practical Production Polish:** Built-in support for native ArtCraft icons, shapes, and emojis, crisp programmatic QR codes (defaulting promotional showcases to GitHub without pressuring viewers), and seamless switching between Arabic, English, and bilingual workflows.
 - **Cloud & Local AI Compatibility:** Works smoothly with both **Local AI** and **Cloud AI** assistants (a stronger cloud subscription delivers noticeably faster, more stable multi-step execution).
-- **Live Upstream Sync & v2.5.0 Enhancements:** Automatically stays up to date with the verified open-source tools curated in this public repository — including **Google AI Studio Dramatic HD Audio & Multimodal Vision Critique**, **5-Phase Pre-Edit Virality Review & Full Auto-Fix**, optional **Rigby2D** 2D skeletal rigging, and the **Nano Banana Pro Prompt & Production Hub**.
+- **Live Upstream Sync & v2.6.0 Enhancements:** Automatically stays up to date with the verified open-source tools curated in this public repository — including **Universal GPU Auto-Detect (`NVENC` / `AMF` / `QSV` / `VideoToolbox`) + Hybrid EffectCraft/GPU Pipeline**, **7 Non-Negotiable Video Engineering Rules & 3 Modular Style Presets**, **Google AI Studio Dramatic HD Audio & Multimodal Vision Critique**, **5-Phase Pre-Edit Virality Review & Full Auto-Fix**, optional **Rigby2D** 2D skeletal rigging, and the **Nano Banana Pro Prompt & Production Hub**.
 
 ---
 

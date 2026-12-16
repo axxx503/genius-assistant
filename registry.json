@@ -4,19 +4,19 @@
   "hub_url": "https://github.com/axxx503/genius-assistant",
   "raw_base": "https://raw.githubusercontent.com/axxx503/genius-assistant/main/",
   "pro_release": {
-    "latest_version": "2.5.0",
+    "latest_version": "2.6.0",
     "release_date": "2026-12-16",
     "download_url": "https://app.gumroad.com/library",
     "product_url": "https://mystique5061.gumroad.com/l/genius-assistant",
     "highlights_ar": [
-      "تكامل Google AI Studio القياسي (بالمفتاح المحلي الخاص بالمستخدم): تعليق صوتي درامي تعبيري HD وتحكيم بصري متعدد الوسائط على لقطات المعاينة قبل التصدير النهائي.",
-      "معيار الإنتاج الوثائقي S-Tier: قاعدة الـ 2.5 ثانية لتغيير الكادر، خطوط عرض قوية، ومعالجة CRT نظيفة مع مؤثرات CC0.",
-      "محور Nano Banana Pro وRigby2D وحلقة المراحل الخمس والتحسين الذاتي مع التحديث الصامت مدى الحياة."
+      "الاكتشاف التلقائي للتسريع العتادي GPU (NVIDIA / AMD / Intel / macOS / CPU fallback) مع المسار الهجين: مرآة مشروع غير مدمرة داخل EffectCraft بجانب رندر نهائي فائق السرعة عبر GPU.",
+      "تثبيت القواعد الهندسية الـ 7 الثابتة: ثبات الإطار وسنترة الوجوه، تحويل HDR10 التلقائي، ترتيب ترجمة عربية RTL مضمون، فحص لوحة 3x3 قبل الرندر، ومكساج 3 مسارات بـ -14.5 LUFS (VO + صوت بيئي غير موسيقي اختياري + مؤثرات CC0 فقط).",
+      "3 قوالب أسلوب بصرية معيارية قابلة للتبديل حسب نوع الفيديو (retro_noir / modern_tech / localization_reveal) مع التحديث الصامت مدى الحياة."
     ],
     "highlights_en": [
-      "Google AI Studio Standard Integration (using buyer's own local API key): dramatic per-scene expressive HD voiceovers and automatic Multimodal Vision Critique on preview frames before final render.",
-      "S-Tier Documentary Production Rules: 2.5-second visual cut cadence, bold display typography, CRT/noir polish, and ducked CC0 SFX.",
-      "Includes Nano Banana Pro Prompt Hub, Rigby2D, 5-Phase Self-Improvement Loop, and silent lifetime background updates."
+      "Universal GPU Auto-Detect (NVIDIA NVENC / AMD AMF / Intel QSV / macOS VideoToolbox / CPU fallback) + Hybrid Pipeline: editable non-destructive EffectCraft mirror alongside GPU-accelerated final export.",
+      "7 Non-Negotiable Video Engineering Rules: face-centered Rotation=0 framing, automatic HDR10-to-BT.709 tonemapping, verified Arabic RTL kinetic captions, 3x3 Contact Sheet pre-render gate, and -14.5 LUFS 3-stem audio mix (VO + optional non-musical CC0 room-tone + ducked SFX).",
+      "3 Modular Style Presets (retro_noir, modern_tech, localization_reveal) tailored to video genre, plus silent lifetime background updates."
     ]
   },
   "modules": [

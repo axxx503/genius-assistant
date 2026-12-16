@@ -13,7 +13,7 @@
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/Index%20License-MIT-2563EB?style=for-the-badge" alt="Index License MIT" /></a>
     <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Genius%20Assistant%20Pro-%2410%20One--Time-10B981?style=for-the-badge" alt="Genius Assistant Pro $10 One-Time" /></a>
-    <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Latest%20Pro%20Release-v2.5.0-0F766E?style=for-the-badge" alt="Latest Pro Release v2.5.0" /></a>
+    <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Latest%20Pro%20Release-v2.6.0-0F766E?style=for-the-badge" alt="Latest Pro Release v2.6.0" /></a>
     <a href="https://github.com/axxx503/genius-assistant"><img src="https://img.shields.io/badge/GitHub-Public%20Index-111827?style=for-the-badge&logo=github" alt="المستودع العام الرسمي" /></a>
   </p>
 
@@ -44,7 +44,7 @@
 - **منظومة المؤثرات الصوتية الذكية (VO + SFX فقط دون موسيقى):** إبقاء المؤثرات الصوتية (SFX) مفعّلة بالكامل عبر البحث عن مؤثرات آمنة الحقوق برخصة CC0، مع خيار تقييم واختيار أنظف مقطع ومزامنته بدقة على فريم الحركة داخل EffectCraft — مع إزالة أي خيار أو سؤال يتعلق بالموسيقى من تدفق المستخدم وفصل أي موسيقى مستقلة يضيفها النموذج في مسار جانبي منفصل تماماً.
 - **ميزات عملية متكاملة:** دعم أيقونات وأشكال وإيموجيات ArtCraft المعتمدة، وتوليد رموز QR برمجية حقيقية (تُوجَّه افتراضياً في العروض الترويجية إلى رابط GitHub دون إقحام روابط دفع)، وتحويل سلس وسريع بين العربية والإنجليزية.
 - **توافق كامل مع الذكاء الاصطناعي المحلي والسحابي:** تعمل مع النماذج المحلية والسحابية على حد سواء، مع ملاحظة أن الاشتراك السحابي القوي يمنحك تجربة أسرع وأكثر استقراراً.
-- **تحديث تلقائي للروابط ومزايا v2.5.0:** تبقى متصلة بأحدث الروابط الرسمية المعتمدة في هذا المستودع العام — بما يشمل **الصوت الوثائقي التعبيري HD والتحكيم البصري عبر Google AI Studio**، و**حلقة التقييم والتحسين الذاتي في 5 مراحل**، ودعم **Rigby2D**، ومحور **Nano Banana Pro**.
+- **تحديث تلقائي للروابط ومزايا v2.6.0:** تبقى متصلة بأحدث الروابط الرسمية المعتمدة في هذا المستودع العام — بما يشمل **الاكتشاف التلقائي للتسريع العتادي GPU والمسار الهجين بين EffectCraft وFFmpeg**، و**7 قواعد هندسية ثابتة و3 قوالب أسلوب بصرية معيارية**، و**الصوت الوثائقي التعبيري HD والتحكيم البصري عبر Google AI Studio**، و**حلقة التقييم والتحسين الذاتي في 5 مراحل**، ودعم **Rigby2D**، ومحور **Nano Banana Pro**.
 
 ---
 
