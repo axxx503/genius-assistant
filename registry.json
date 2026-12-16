@@ -1,8 +1,24 @@
 {
   "schema_version": "1.0.0",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "hub_url": "https://github.com/axxx503/genius-assistant",
   "raw_base": "https://raw.githubusercontent.com/axxx503/genius-assistant/main/",
+  "pro_release": {
+    "latest_version": "2.0.0",
+    "release_date": "2026-12-15",
+    "download_url": "https://app.gumroad.com/library",
+    "product_url": "https://mystique5061.gumroad.com/l/genius-assistant",
+    "highlights_ar": [
+      "نظام التحديث الذكي ذو الطبقتين: تنبيه تلقائي بالإصدارات الجديدة وتحديث آمن للملفات مع نسخة احتياطية وتراجع تلقائي.",
+      "منظومة المؤثرات الصوتية الذكية: بحث عن مؤثرات CC0 آمنة الحقوق مع دعم التقييم الصوتي والمزامنة الدقيقة على الفريم.",
+      "العمل التشاركي الحي داخل تطبيقات ArtCraft مع التوجيه الصوتي البشري والتوافق مع الذكاء الاصطناعي المحلي والسحابي."
+    ],
+    "highlights_en": [
+      "Two-layer smart update system: automatic release notifications plus safe self-update with backup and automatic rollback.",
+      "Smart Real SFX workflow: copyright-safe CC0 audio discovery with optional evaluation and frame-accurate timeline placement.",
+      "Live open-app co-editing across the ArtCraft suite with human voiceover routing and Cloud + Local AI compatibility."
+    ]
+  },
   "modules": [
     {
       "id": "craft-launcher",
