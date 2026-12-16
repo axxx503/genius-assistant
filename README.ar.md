@@ -13,6 +13,7 @@
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/Index%20License-MIT-2563EB?style=for-the-badge" alt="Index License MIT" /></a>
     <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Genius%20Assistant%20Pro-%2410%20One--Time-10B981?style=for-the-badge" alt="Genius Assistant Pro $10 One-Time" /></a>
+    <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Latest%20Pro%20Release-v2.4.0-0F766E?style=for-the-badge" alt="Latest Pro Release v2.4.0" /></a>
     <a href="https://github.com/axxx503/genius-assistant"><img src="https://img.shields.io/badge/GitHub-Public%20Index-111827?style=for-the-badge&logo=github" alt="المستودع العام الرسمي" /></a>
   </p>
 
@@ -43,7 +44,7 @@
 - **منظومة المؤثرات الصوتية الذكية (VO + SFX فقط دون موسيقى):** إبقاء المؤثرات الصوتية (SFX) مفعّلة بالكامل عبر البحث عن مؤثرات آمنة الحقوق برخصة CC0، مع خيار تقييم واختيار أنظف مقطع ومزامنته بدقة على فريم الحركة داخل EffectCraft — مع إزالة أي خيار أو سؤال يتعلق بالموسيقى من تدفق المستخدم وفصل أي موسيقى مستقلة يضيفها النموذج في مسار جانبي منفصل تماماً.
 - **ميزات عملية متكاملة:** دعم أيقونات وأشكال وإيموجيات ArtCraft المعتمدة، وتوليد رموز QR برمجية حقيقية (تُوجَّه افتراضياً في العروض الترويجية إلى رابط GitHub دون إقحام روابط دفع)، وتحويل سلس وسريع بين العربية والإنجليزية.
 - **توافق كامل مع الذكاء الاصطناعي المحلي والسحابي:** تعمل مع النماذج المحلية والسحابية على حد سواء، مع ملاحظة أن الاشتراك السحابي القوي يمنحك تجربة أسرع وأكثر استقراراً.
-- **تحديث تلقائي للروابط:** تبقى متصلة بأحدث الروابط الرسمية المعتمدة في هذا المستودع العام.
+- **تحديث تلقائي للروابط ومزايا v2.4.0:** تبقى متصلة بأحدث الروابط الرسمية المعتمدة في هذا المستودع العام — بما يشمل **حلقة التقييم والتحسين الذاتي في 5 مراحل**، ودعم **Rigby2D** للتحريك العظمي ثنائي الأبعاد، ومحور **Nano Banana Pro** لصناعة البرومبتات والإنتاج البصري.
 
 ---
 
@@ -81,8 +82,8 @@
 | Claude Drawing Skill (اختياري) | `cloveric` | [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) | أداة رسم توضيحي برمجية بـ Python و Pillow | `MIT` |
 | Baidu Unlimited-SVG (اختياري) | `baidu` | [Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | أداة مكملة بعد التوليد البصري لتحويل الصور النقطية (PNG/JPG) والشعارات والأيقونات إلى فيكتور SVG نظيف قابل للتحريك داخل EffectCraft و Bang Motion | `MIT` |
 | Rigby2D (اختياري) | `jaisurya-dev-art` | [rigby2d](https://github.com/jaisurya-dev-art/rigby2d) | تحريك عظمي ثنائي الأبعاد للشخصيات والعناصر (AutoRig من PSD/SVG، تدوير 2.5D، مزامنة شفاه، و MCP) وتصدير WebM شفاف أو PNG إلى EffectCraft | `MIT OR Apache-2.0` |
-| محور Nano Banana Pro (12 مستودعاً اختيارياً) | `YouMind-OpenLab` و`ZeroLu` و`fanhhh1103` و`Kovname` و`0xsline` و`smixs` | [الفهرس الكامل](docs/ar/ECOSYSTEM.ar.md#محور-nano-banana--nano-banana-pro-وصناعة-البرومبتات-اختياري) | أكثر من 10,000 برومبت، شخصيات بيكسل، Live2D من 25 طبقة، ريندر Blender، ستوري بورد، شرائح عروض وإخراج سينمائي | `MIT` / `Apache-2.0` / `GPL-3.0` / `CC-BY-4.0` |
-| مهارات الوكلاء والرسوم المعرفية (4 مستودعات اختيارية) | `Graphify-Labs` و`addyosmani` و`gemini-cli-extensions` و`rominirani` | [الفهرس الكامل](docs/ar/ECOSYSTEM.ar.md#مهارات-الوكلاء-والحلقات-التكرارية-والرسوم-المعرفية-اختياري) | رسوم معرفية (`graphify`)، هندسة مهارات (`agent-skills`)، حلقات تحسين منضبطة (`ralph`) ومهارات Antigravity | `Apache-2.0` / `MIT` |
+| محور Nano Banana Pro (12 مستودعاً اختيارياً) | `YouMind-OpenLab` و`ZeroLu` و`fanhhh1103` و`Kovname` و`0xsline` و`smixs` | [الفهرس الكامل](docs/ar/ECOSYSTEM.ar.md#محور-nano-banana-pro-وصناعة-البرومبتات-اختياري) | أكثر من 10,000 برومبت، شخصيات بيكسل، Live2D من 25 طبقة، ريندر Blender، ستوري بورد، شرائح عروض وإخراج سينمائي | `MIT` / `Apache-2.0` / `GPL-3.0` / `CC-BY-4.0` |
+| مهارات الوكلاء والرسوم المعرفية (4 مستودعات اختيارية) | `Graphify-Labs` و`addyosmani` و`gemini-cli-extensions` و`rominirani` | [الفهرس الكامل](docs/ar/ECOSYSTEM.ar.md#مهارات-الوكلاء-والرسوم-المعرفية-اختياري) | رسوم معرفية (`graphify`)، هندسة مهارات (`agent-skills`)، حلقات تحسين منضبطة (`ralph`) ومهارات Antigravity | `Apache-2.0` / `MIT` |
 | Openverse Audio API (عبر API فقط) | `WordPress` | [openverse](https://github.com/WordPress/openverse) | البحث عبر الواجهة البرمجية فقط عن مؤثرات صوتية برخصة CC0 آمنة لحقوق يوتيوب دون استنساخ المستودع محلياً | `MIT` / فلتر `CC0` |
 | Earshot (اختياري) | `Leonxlnx` | [earshot](https://github.com/Leonxlnx/earshot) | فحص وتقييم ومقارنة المقاطع الصوتية لاختيار الأنسب للمشهد (الإضافة الاختيارية listen تستخدم نماذج CLAP و AudioSet محلية) | `MIT` |
 | Clipwing Real SFX (مرجع اختياري) | `Clipwing` | [skills/real-sfx](https://github.com/Clipwing/skills/tree/main/skills/real-sfx) | مرجع خارجي لمزامنة المؤثرات الصوتية على الفريم بدقة داخل التايملاين (مُكيّف لقاعدة VO + SFX فقط دون موسيقى) | بدون رخصة صريحة (راجع المصدر؛ حزمة uisfx `CC0`) |

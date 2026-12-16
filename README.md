@@ -13,6 +13,7 @@
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/Index%20License-MIT-2563EB?style=for-the-badge" alt="Index License MIT" /></a>
     <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Genius%20Assistant%20Pro-%2410%20One--Time-10B981?style=for-the-badge" alt="Genius Assistant Pro $10 One-Time" /></a>
+    <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Latest%20Pro%20Release-v2.4.0-0F766E?style=for-the-badge" alt="Latest Pro Release v2.4.0" /></a>
     <a href="https://github.com/axxx503/genius-assistant"><img src="https://img.shields.io/badge/GitHub-Public%20Index-111827?style=for-the-badge&logo=github" alt="Official GitHub Repository" /></a>
   </p>
 
@@ -43,7 +44,7 @@ However, if you want to skip weeks of trial, error, and manual tuning and use **
 - **Smart Real SFX & Audio Discipline:** Keeps **Sound Effects (`SFX`)** fully enabled with copyright-safe `CC0` audio discovery, optional AI audio evaluation, and frame-accurate placement on non-destructive **EffectCraft** layers — while removing any background-music option or prompt from the user workflow and isolating any independent AI-generated music onto a separate side track unrelated to the user's prompt.
 - **Practical Production Polish:** Built-in support for native ArtCraft icons, shapes, and emojis, crisp programmatic QR codes (defaulting promotional showcases to GitHub without pressuring viewers), and seamless switching between Arabic, English, and bilingual workflows.
 - **Cloud & Local AI Compatibility:** Works smoothly with both **Local AI** and **Cloud AI** assistants (a stronger cloud subscription delivers noticeably faster, more stable multi-step execution).
-- **Live Upstream Sync:** Automatically stays up to date with the verified open-source tools curated in this public repository.
+- **Live Upstream Sync & v2.4.0 Enhancements:** Automatically stays up to date with the verified open-source tools curated in this public repository — including **5-Phase Pre-Edit Virality Review & Full Auto-Fix**, optional **Rigby2D** 2D skeletal rigging, and the **Nano Banana Pro Prompt & Production Hub**.
 
 ---
 
@@ -81,8 +82,8 @@ All external projects below remain hosted at their official repositories under t
 | **Claude Drawing Skill** *(Optional)* | `cloveric` | [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) | Procedural Python / Pillow illustration generator | `MIT` |
 | **Baidu Unlimited-SVG** *(Optional)* | `baidu` | [Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Post-generation raster-to-SVG complement converting PNG/JPG, logos & icons into scalable SVG vectors for EffectCraft & Bang Motion | `MIT` |
 | **Rigby2D** *(Optional)* | `jaisurya-dev-art` | [rigby2d](https://github.com/jaisurya-dev-art/rigby2d) | 2D skeletal rigging (`AutoRig` from layered PSD/SVG, 2.5D turns, IK/physics, lip-sync & MCP) exporting transparent WebM/PNG layers into EffectCraft | `MIT OR Apache-2.0` |
-| **Nano Banana Pro Hub** *(12 Optional Repos)* | `YouMind-OpenLab`, `ZeroLu`, `fanhhh1103`, `Kovname`, `0xsline`, `smixs`, etc. | [Full Index](ECOSYSTEM.md#nano-banana--nano-banana-pro-prompt--production-hub-optional) | 10,000+ curated Nano Banana Pro prompts, pixel sprites, Live2D 25-part RGBA, Blender cloud render, storyboards, PPT slides & film blocking | `MIT` / `Apache-2.0` / `GPL-3.0` / `CC-BY-4.0` |
-| **Agent & Graph Skills** *(4 Optional Repos)* | `Graphify-Labs`, `addyosmani`, `gemini-cli-extensions`, `rominirani` | [Full Index](ECOSYSTEM.md#agent-engineering-planning-loops--knowledge-graphs-optional) | Knowledge graphs (`graphify`), spec-driven engineering (`agent-skills`), bounded iteration loops (`ralph`) & Antigravity skills | `Apache-2.0` / `MIT` |
+| **Nano Banana Pro Hub** *(12 Optional Repos)* | `YouMind-OpenLab`, `ZeroLu`, `fanhhh1103`, `Kovname`, `0xsline`, `smixs`, etc. | [Full Index](ECOSYSTEM.md#nano-banana-pro-prompt-and-production-hub-optional) | 10,000+ curated Nano Banana Pro prompts, pixel sprites, Live2D 25-part RGBA, Blender cloud render, storyboards, PPT slides & film blocking | `MIT` / `Apache-2.0` / `GPL-3.0` / `CC-BY-4.0` |
+| **Agent & Graph Skills** *(4 Optional Repos)* | `Graphify-Labs`, `addyosmani`, `gemini-cli-extensions`, `rominirani` | [Full Index](ECOSYSTEM.md#agent-engineering-and-knowledge-graphs-optional) | Knowledge graphs (`graphify`), spec-driven engineering (`agent-skills`), bounded iteration loops (`ralph`) & Antigravity skills | `Apache-2.0` / `MIT` |
 | **Openverse Audio API** *(API Only)* | `WordPress` | [openverse](https://github.com/WordPress/openverse) | REST API search for copyright-safe public-domain (`CC0`) sound effects without local cloning | `MIT` / `CC0` filter |
 | **Earshot** *(Optional)* | `Leonxlnx` | [earshot](https://github.com/Leonxlnx/earshot) | Audio evaluation, ranking, comparison & procedural SFX toolkit (optional `[listen]` extra uses local CLAP/AudioSet models) | `MIT` |
 | **Clipwing Real SFX** *(Optional Ref)* | `Clipwing` | [skills/real-sfx](https://github.com/Clipwing/skills/tree/main/skills/real-sfx) | External reference for frame-accurate SFX placement & cue verification (adapted for VO + SFX only) | `No explicit LICENSE` (check upstream; `uisfx` is `CC0`) |

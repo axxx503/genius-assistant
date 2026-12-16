@@ -57,7 +57,7 @@ Combine audiovisual pacing diagnostics with hook psychology and copy/SEO evaluat
 
 ---
 
-## Nano Banana / Nano Banana Pro Prompt & Production Hub *(Optional)*
+## Nano Banana Pro Prompt and Production Hub *(Optional)*
 
 | Project | Author / Source | Official Repository | Practical Role | License |
 | :--- | :--- | :--- | :--- | :--- |
@@ -76,7 +76,7 @@ Combine audiovisual pacing diagnostics with hook psychology and copy/SEO evaluat
 
 ---
 
-## Agent Engineering, Planning Loops & Knowledge Graphs *(Optional)*
+## Agent Engineering and Knowledge Graphs *(Optional)*
 
 | Project | Author / Source | Official Repository | Practical Role | License |
 | :--- | :--- | :--- | :--- | :--- |
