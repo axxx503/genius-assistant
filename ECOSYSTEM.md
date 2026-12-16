@@ -34,6 +34,17 @@ This optional 3-stage pipeline brings copyright-safe, frame-accurate sound desig
 
 ---
 
+## Virality & Content Retention Analytics *(Optional)*
+
+Combine audiovisual pacing diagnostics with hook psychology and copy/SEO evaluation before editing or publishing:
+
+| Project | Author / Source | Official Repository | Practical Role | License |
+| :--- | :--- | :--- | :--- | :--- |
+| **AI Virality Predictor** *(Optional)* | `123angmish` | [ai-virality-predictor](https://github.com/123angmish/ai-virality-predictor) | ML & computer-vision analyzer for hook motion, cut pacing, audio energy & platform fit (Shorts / TikTok / Reels) | `MIT` |
+| **AI Viral Prediction Tool** *(Optional Ref)* | `danilobatson` | [ai-viral-prediction-tool](https://github.com/danilobatson/ai-viral-prediction-tool) | Content psychology & creator-metrics virality app (standalone app uses optional Gemini / LunarCrush API keys) | `No explicit LICENSE` (check upstream) |
+
+---
+
 ## Optional Modules & Reference Indexes
 
 | Project | Author / Source | Official Repository | Practical Role | License |

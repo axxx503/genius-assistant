@@ -83,6 +83,8 @@ All external projects below remain hosted at their official repositories under t
 | **Openverse Audio API** *(API Only)* | `WordPress` | [openverse](https://github.com/WordPress/openverse) | REST API search for copyright-safe public-domain (`CC0`) sound effects without local cloning | `MIT` / `CC0` filter |
 | **Earshot** *(Optional)* | `Leonxlnx` | [earshot](https://github.com/Leonxlnx/earshot) | Audio evaluation, ranking, comparison & procedural SFX toolkit (optional `[listen]` extra uses local CLAP/AudioSet models) | `MIT` |
 | **Clipwing Real SFX** *(Optional Ref)* | `Clipwing` | [skills/real-sfx](https://github.com/Clipwing/skills/tree/main/skills/real-sfx) | External reference for frame-accurate SFX placement & cue verification (adapted for VO + SFX only) | `No explicit LICENSE` (check upstream; `uisfx` is `CC0`) |
+| **AI Virality Predictor** *(Optional)* | `123angmish` | [ai-virality-predictor](https://github.com/123angmish/ai-virality-predictor) | ML & computer-vision video pacing, hook motion & multi-platform virality analyzer | `MIT` |
+| **AI Viral Prediction Tool** *(Optional Ref)* | `danilobatson` | [ai-viral-prediction-tool](https://github.com/danilobatson/ai-viral-prediction-tool) | Content psychology & live social-data virality predictor (standalone uses optional Gemini / LunarCrush APIs) | `No explicit LICENSE` (check upstream) |
 | **Explainer-Video Topic** *(Ref)* | Community | [explainer-video](https://github.com/topics/explainer-video) | Curated GitHub topic of open-source explainer tools | Various |
 
 Browse the full categorized directory in [`ECOSYSTEM.md`](ECOSYSTEM.md).

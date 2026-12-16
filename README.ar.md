@@ -83,6 +83,8 @@
 | Openverse Audio API (عبر API فقط) | `WordPress` | [openverse](https://github.com/WordPress/openverse) | البحث عبر الواجهة البرمجية فقط عن مؤثرات صوتية برخصة CC0 آمنة لحقوق يوتيوب دون استنساخ المستودع محلياً | `MIT` / فلتر `CC0` |
 | Earshot (اختياري) | `Leonxlnx` | [earshot](https://github.com/Leonxlnx/earshot) | فحص وتقييم ومقارنة المقاطع الصوتية لاختيار الأنسب للمشهد (الإضافة الاختيارية listen تستخدم نماذج CLAP و AudioSet محلية) | `MIT` |
 | Clipwing Real SFX (مرجع اختياري) | `Clipwing` | [skills/real-sfx](https://github.com/Clipwing/skills/tree/main/skills/real-sfx) | مرجع خارجي لمزامنة المؤثرات الصوتية على الفريم بدقة داخل التايملاين (مُكيّف لقاعدة VO + SFX فقط دون موسيقى) | بدون رخصة صريحة (راجع المصدر؛ حزمة uisfx `CC0`) |
+| AI Virality Predictor (اختياري) | `123angmish` | [ai-virality-predictor](https://github.com/123angmish/ai-virality-predictor) | تحليل بصري وصوتي بالذكاء الاصطناعي لقياس قوة الهوك وسرعة القطع وتوقع الانتشار للمنصات | `MIT` |
+| AI Viral Prediction Tool (مرجع اختياري) | `danilobatson` | [ai-viral-prediction-tool](https://github.com/danilobatson/ai-viral-prediction-tool) | تحليل سيكولوجية المحتوى وتوقع التفاعل (التشغيل المستقل يطلب مفتاح Gemini و LunarCrush اختيارياً) | بدون رخصة صريحة (راجع المصدر) |
 | مكتبة explainer-video (مرجع) | مجتمع GitHub | [explainer-video](https://github.com/topics/explainer-video) | فهرس مشاريع الفيديو التوضيحي مفتوحة المصدر | رخص متعددة |
 
 تصفّح الفهرس الكامل المصنّف في [فهرس المنظومة بالعربية](docs/ar/ECOSYSTEM.ar.md).
