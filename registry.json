@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "hub_url": "https://github.com/axxx503/genius-assistant",
   "raw_base": "https://raw.githubusercontent.com/axxx503/genius-assistant/main/",
   "pro_release": {
-    "latest_version": "2.3.0",
+    "latest_version": "2.4.0",
     "release_date": "2026-12-16",
     "download_url": "https://app.gumroad.com/library",
     "product_url": "https://mystique5061.gumroad.com/l/genius-assistant",
     "highlights_ar": [
-      "تكامل اختياري متكامل مع Rigby2D للتحريك العظمي ثنائي الأبعاد (AutoRig من PSD/SVG، تدوير 2.5D، مزامنة الشفاه، وتصدير WebM شفاف أو PNG إلى طبقات EffectCraft المستقلة).",
-      "حلقة الإنتاج والتدقيق الذاتي الذكية من 5 مراحل: كتابة النص، تقييم الانتشار قبل المونتاج، بوابة الموافقة الإجبارية، المونتاج الحي، ثم المراجعة النهائية مع التغذية الراجعة الذاتية وخيار الحل الأوتوماتيكي الشامل.",
-      "تجربة محادثة كاملة عبر الشات مع التحديث الذاتي الخلفي الصامت مدى الحياة."
+      "محور Nano Banana / Nano Banana Pro المتكامل: ترشيح وتوليد برومبتات احترافية مخصصة في الشات (شخصيات بيكسل، Live2D، ريندر ثلاثي الأبعاد، تضاريس، شرائح عروض، ستوري بورد، وصفحات هبوط) مع توجيه غير مدمر لطبقات ArtCraft وEffectCraft.",
+      "دمج 16 مستودعاً مفتوح المصدر اختيارياً تشمل مكتبات برومبتات Nano Banana Pro، ومهارات التوجيه السينمائي (visual-skills)، وحلقات التحقق والتخطيط (agent-skills وralph وgraphify).",
+      "حلقة الإنتاج والتدقيق الذاتي الذكية في 5 مراحل مع خيار الحل الأوتوماتيكي الشامل والتحديث الصامت مدى الحياة."
     ],
     "highlights_en": [
-      "Seamless optional Rigby2D 2D skeletal animation integration (PSD/SVG AutoRig, 2.5D head/body turns, viseme lip-sync, and transparent WebM/PNG export onto independent EffectCraft layers).",
-      "5-Phase Smart Production & Self-Improvement Loop: Script Writing, Pre-Edit Virality Rating, Mandatory Go/No-Go Gate, Live ArtCraft Editing, and End-to-End Final Audit with Self-Feedback and Full Auto-Fix.",
-      "Zero-Terminal Chat-First experience with silent automatic lifetime updates."
+      "Integrated Nano Banana / Nano Banana Pro Prompt & Production Hub: chat-first prompt generation and style recommendation (pixel sprites, Live2D rigs, 3D renders, terrains, slides, storyboards, hero pages) routed non-destructively into ArtCraft & EffectCraft layers.",
+      "16 newly indexed optional open-source repositories spanning Nano Banana Pro prompt libraries, film directing skills (visual-skills), and agent engineering/knowledge-graph tools (graphify, agent-skills, ralph, antigravity-skills).",
+      "5-Phase Smart Production & Full Auto-Fix loop with silent lifetime background updates."
     ]
   },
   "modules": [
@@ -326,6 +326,324 @@
         "manim",
         "blender",
         "reference"
+      ]
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify (Knowledge Graph for Code & Docs)",
+      "author": "Graphify-Labs",
+      "upstream_url": "https://github.com/Graphify-Labs/graphify",
+      "clone_url": "https://github.com/Graphify-Labs/graphify.git",
+      "folder": "Graphify-Labs__graphify",
+      "license": "Apache-2.0",
+      "category": "agent-engineering",
+      "required": false,
+      "default_install": false,
+      "description": "Optional knowledge-graph builder turning codebases, docs, schemas, configs, and PDFs into queryable context for large multi-asset projects.",
+      "tags": [
+        "graphify",
+        "knowledge-graph",
+        "agent",
+        "context",
+        "optional"
+      ]
+    },
+    {
+      "id": "agent-skills",
+      "name": "Addy Osmani Agent Skills",
+      "author": "addyosmani",
+      "upstream_url": "https://github.com/addyosmani/agent-skills",
+      "clone_url": "https://github.com/addyosmani/agent-skills.git",
+      "folder": "addyosmani__agent-skills",
+      "license": "MIT",
+      "category": "agent-engineering",
+      "required": false,
+      "default_install": false,
+      "description": "Optional production-grade AI agent engineering skills for spec-driven planning, structured verification, and clean execution.",
+      "tags": [
+        "agent-skills",
+        "planning",
+        "verification",
+        "engineering",
+        "optional"
+      ]
+    },
+    {
+      "id": "ralph",
+      "name": "Ralph Iterative Loop Extension",
+      "author": "gemini-cli-extensions",
+      "upstream_url": "https://github.com/gemini-cli-extensions/ralph",
+      "clone_url": "https://github.com/gemini-cli-extensions/ralph.git",
+      "folder": "gemini-cli-extensions__ralph",
+      "license": "Apache-2.0",
+      "category": "agent-engineering",
+      "required": false,
+      "default_install": false,
+      "description": "Optional bounded iterative loop workflow for disciplined multi-pass self-correction and quality convergence.",
+      "tags": [
+        "ralph",
+        "loop",
+        "iteration",
+        "self-correction",
+        "optional"
+      ]
+    },
+    {
+      "id": "antigravity-skills",
+      "name": "Antigravity Sample Skills",
+      "author": "rominirani",
+      "upstream_url": "https://github.com/rominirani/antigravity-skills",
+      "clone_url": "https://github.com/rominirani/antigravity-skills.git",
+      "folder": "rominirani__antigravity-skills",
+      "license": "No explicit LICENSE (review upstream terms)",
+      "category": "agent-engineering",
+      "required": false,
+      "default_install": false,
+      "description": "Optional reference collection of Google Antigravity agent skills and automation patterns.",
+      "tags": [
+        "antigravity",
+        "skills",
+        "reference",
+        "optional"
+      ]
+    },
+    {
+      "id": "awesome-nano-banana-pro-prompts",
+      "name": "Awesome Nano Banana Pro Prompts (10,000+)",
+      "author": "YouMind-OpenLab",
+      "upstream_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "clone_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts.git",
+      "folder": "YouMind-OpenLab__awesome-nano-banana-pro-prompts",
+      "license": "Check upstream LICENSE",
+      "category": "nano-banana-prompts",
+      "required": false,
+      "default_install": false,
+      "description": "Optional curated library of 10,000+ Nano Banana Pro prompts with visual previews across 16 languages.",
+      "tags": [
+        "nano-banana",
+        "prompts",
+        "gemini",
+        "library",
+        "optional"
+      ]
+    },
+    {
+      "id": "awesome-nanobanana-pro",
+      "name": "Awesome NanoBanana Pro Guide",
+      "author": "ZeroLu",
+      "upstream_url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+      "clone_url": "https://github.com/ZeroLu/awesome-nanobanana-pro.git",
+      "folder": "ZeroLu__awesome-nanobanana-pro",
+      "license": "MIT",
+      "category": "nano-banana-prompts",
+      "required": false,
+      "default_install": false,
+      "description": "Optional MIT-licensed Nano Banana Pro prompt engineering patterns, styles, and creative examples.",
+      "tags": [
+        "nano-banana",
+        "prompt-engineering",
+        "examples",
+        "optional"
+      ]
+    },
+    {
+      "id": "nano-banana-pro-prompts-recommend-skill",
+      "name": "Nano Banana Pro Prompts Recommend Skill",
+      "author": "YouMind-OpenLab",
+      "upstream_url": "https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill",
+      "clone_url": "https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill.git",
+      "folder": "YouMind-OpenLab__nano-banana-pro-prompts-recommend-skill",
+      "license": "No explicit LICENSE (review upstream terms)",
+      "category": "nano-banana-prompts",
+      "required": false,
+      "default_install": false,
+      "description": "Optional AI prompt recommendation skill indexing 10,000+ Nano Banana Pro prompts by use case and style.",
+      "tags": [
+        "nano-banana",
+        "recommend",
+        "prompts",
+        "skill",
+        "optional"
+      ]
+    },
+    {
+      "id": "nb3-pixel-character-craft",
+      "name": "NB3 Pixel Character Craft",
+      "author": "cayden970207",
+      "upstream_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "clone_url": "https://github.com/cayden970207/nb3-pixel-character-craft.git",
+      "folder": "cayden970207__nb3-pixel-character-craft",
+      "license": "Check upstream LICENSE",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional Nano Banana 3 agent skill for true-pixel 2D character sprites (12 studio starters + 2-bone IK rigs).",
+      "tags": [
+        "nano-banana",
+        "pixel-art",
+        "sprites",
+        "2d",
+        "optional"
+      ]
+    },
+    {
+      "id": "terrabanana",
+      "name": "TerraBanana (2D Layout to 3D Terrain)",
+      "author": "xikhar",
+      "upstream_url": "https://github.com/xikhar/terrabanana",
+      "clone_url": "https://github.com/xikhar/terrabanana.git",
+      "folder": "xikhar__terrabanana",
+      "license": "No explicit LICENSE (review upstream terms)",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional browser-based Nano Banana 3 tool turning painted 2D layouts into 3D terrain concepts.",
+      "tags": [
+        "nano-banana",
+        "terrain",
+        "3d",
+        "environment",
+        "optional"
+      ]
+    },
+    {
+      "id": "nano-banana-3-live2d-rig",
+      "name": "Nano Banana 3 Live2D Rig & 25-Part Extractor",
+      "author": "fanhhh1103",
+      "upstream_url": "https://github.com/fanhhh1103/nano-banana-3-live2d-rig",
+      "clone_url": "https://github.com/fanhhh1103/nano-banana-3-live2d-rig.git",
+      "folder": "fanhhh1103__nano-banana-3-live2d-rig",
+      "license": "MIT",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional zero-dependency WebGL2 Live2D rig viewer & 25-part RGBA extractor pairing with PhotoCraft, Rigby2D, and EffectCraft.",
+      "tags": [
+        "nano-banana",
+        "live2d",
+        "rgba",
+        "rigging",
+        "optional"
+      ]
+    },
+    {
+      "id": "nano-banana-render",
+      "name": "Nano Banana Render (Blender Cloud AI Pipeline)",
+      "author": "Kovname",
+      "upstream_url": "https://github.com/Kovname/nano-banana-render",
+      "clone_url": "https://github.com/Kovname/nano-banana-render.git",
+      "folder": "Kovname__nano-banana-render",
+      "license": "GPL-3.0",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional GPL-3.0 cloud AI render engine & video pipeline for Blender 4.5-5.2 (zero local VRAM, up to 8K).",
+      "tags": [
+        "nano-banana",
+        "blender",
+        "render",
+        "3d",
+        "optional"
+      ]
+    },
+    {
+      "id": "nanobanana-ppt-skills",
+      "name": "NanoBanana PPT Skills",
+      "author": "op7418",
+      "upstream_url": "https://github.com/op7418/NanoBanana-PPT-Skills",
+      "clone_url": "https://github.com/op7418/NanoBanana-PPT-Skills.git",
+      "folder": "op7418__NanoBanana-PPT-Skills",
+      "license": "No explicit LICENSE (review upstream terms)",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional AI slide/PPT image & transition video generator complementing DeckCraft and EffectCraft.",
+      "tags": [
+        "nano-banana",
+        "ppt",
+        "slides",
+        "presentation",
+        "optional"
+      ]
+    },
+    {
+      "id": "redink",
+      "name": "RedInk (One-Sentence Visual Generator)",
+      "author": "HisMax",
+      "upstream_url": "https://github.com/HisMax/RedInk",
+      "clone_url": "https://github.com/HisMax/RedInk.git",
+      "folder": "HisMax__RedInk",
+      "license": "Check upstream LICENSE",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional Nano Banana Pro one-sentence image-and-text carousel generator for social posts and Shorts overlays.",
+      "tags": [
+        "nano-banana",
+        "carousel",
+        "social",
+        "redink",
+        "optional"
+      ]
+    },
+    {
+      "id": "oneshot-hero-landing",
+      "name": "Creating Oneshot Hero Landing Pages",
+      "author": "nroadley",
+      "upstream_url": "https://github.com/nroadley/Creating-Oneshot-Hero-Landing-Pages",
+      "clone_url": "https://github.com/nroadley/Creating-Oneshot-Hero-Landing-Pages.git",
+      "folder": "nroadley__Creating-Oneshot-Hero-Landing-Pages",
+      "license": "MIT",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional Antigravity skill to design and build Omni video-driven parallax hero landing pages from a single prompt.",
+      "tags": [
+        "landing-page",
+        "hero",
+        "parallax",
+        "antigravity",
+        "optional"
+      ]
+    },
+    {
+      "id": "storygen-atelier",
+      "name": "StoryGen-Atelier (AI Storyboard & Video)",
+      "author": "0xsline",
+      "upstream_url": "https://github.com/0xsline/StoryGen-Atelier",
+      "clone_url": "https://github.com/0xsline/StoryGen-Atelier.git",
+      "folder": "0xsline__StoryGen-Atelier",
+      "license": "Apache-2.0",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional Gemini storyboard & Veo transition clip studio feeding planned scenes into FilmCraft and EffectCraft.",
+      "tags": [
+        "storyboard",
+        "video",
+        "gemini",
+        "veo",
+        "optional"
+      ]
+    },
+    {
+      "id": "visual-skills",
+      "name": "Visual Skills (AI Film Director & Blocking)",
+      "author": "smixs",
+      "upstream_url": "https://github.com/smixs/visual-skills",
+      "clone_url": "https://github.com/smixs/visual-skills.git",
+      "folder": "smixs__visual-skills",
+      "license": "CC-BY-4.0",
+      "category": "nano-banana-production",
+      "required": false,
+      "default_install": false,
+      "description": "Optional AI film director skills covering cinematic dramaturgy (Murch, blocking, montage) and prompt syntax.",
+      "tags": [
+        "film-directing",
+        "blocking",
+        "montage",
+        "prompts",
+        "optional"
       ]
     }
   ]
