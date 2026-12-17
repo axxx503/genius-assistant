@@ -13,7 +13,7 @@
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/Index%20License-MIT-2563EB?style=for-the-badge" alt="Index License MIT" /></a>
     <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Genius%20Assistant%20Pro-%2410%20One--Time-10B981?style=for-the-badge" alt="Genius Assistant Pro $10 One-Time" /></a>
-    <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Latest%20Pro%20Release-v2.7.0-0F766E?style=for-the-badge" alt="Latest Pro Release v2.7.0" /></a>
+    <a href="https://mystique5061.gumroad.com/l/genius-assistant"><img src="https://img.shields.io/badge/Latest%20Pro%20Release-v2.7.1-0F766E?style=for-the-badge" alt="Latest Pro Release v2.7.1" /></a>
     <a href="https://github.com/axxx503/genius-assistant"><img src="https://img.shields.io/badge/GitHub-Public%20Index-111827?style=for-the-badge&logo=github" alt="المستودع العام الرسمي" /></a>
   </p>
 
@@ -44,7 +44,7 @@
 - **منظومة المؤثرات الصوتية الذكية (VO + SFX فقط دون موسيقى):** إبقاء المؤثرات الصوتية (SFX) مفعّلة بالكامل عبر البحث عن مؤثرات آمنة الحقوق برخصة CC0، مع خيار تقييم واختيار أنظف مقطع ومزامنته بدقة على فريم الحركة داخل EffectCraft — مع إزالة أي خيار أو سؤال يتعلق بالموسيقى من تدفق المستخدم وفصل أي موسيقى مستقلة يضيفها النموذج في مسار جانبي منفصل تماماً.
 - **ميزات عملية متكاملة:** دعم أيقونات وأشكال وإيموجيات ArtCraft المعتمدة، وتوليد رموز QR برمجية حقيقية (تُوجَّه افتراضياً في العروض الترويجية إلى رابط GitHub دون إقحام روابط دفع)، وتحويل سلس وسريع بين العربية والإنجليزية.
 - **توافق كامل مع الذكاء الاصطناعي المحلي والسحابي:** تعمل مع النماذج المحلية والسحابية على حد سواء، مع ملاحظة أن الاشتراك السحابي القوي يمنحك تجربة أسرع وأكثر استقراراً.
-- **تحديث تلقائي للروابط ومزايا v2.7.0:** تبقى متصلة بأحدث الروابط الرسمية المعتمدة في هذا المستودع العام — بما يشمل **نظام Theme Tokens بـ 5 قوالب حيّة والمُشغّل الموحّد `project_spec.json` بالمسار الهجين (EffectCraft + Auto-GPU)**، و**الخلط الصوتي الثلاثي `-14 LUFS / -1.5 dBTP`**، و**إصلاح الترجمة العربية RTL (`\h`) ولوحة الفحص `4×4`**، و**قوالب الحركة `30fps` والتحقق العكسي من الـ `QR`**، و**الصوت الوثائقي التعبيري HD والتحكيم البصري عبر Google AI Studio**، و**حلقة التقييم والتحسين الذاتي في 5 مراحل**، ودعم **Rigby2D**، ومحور **Nano Banana Pro**.
+- **تحديث تلقائي للروابط ومزايا v2.7.1:** تبقى متصلة بأحدث الروابط الرسمية المعتمدة في هذا المستودع العام — بما يشمل **محرك الهوية المخصّصة من الصفر (تصميم هوية بصرية مستقلة لكل مشروع بدون ثيمات جاهزة متكررة)**، و**المزامنة الفيزيائية بالفقرات (`0.00s Drift Sync`) مع انتقالات `fade` نظيفة**، و**لبنات موشن غرافيك حقيقية بـ `30fps`**، و**المُشغّل الموحّد `project_spec.json` بالمسار الهجين (EffectCraft + Auto-GPU)**، و**الخلط الصوتي الثلاثي `-14 LUFS / <= -1.5 dBTP`**، و**إصلاح الترجمة العربية RTL (`\h`) ولوحة الفحص `4×4`**، و**التحقق العكسي من الـ `QR`**، و**الصوت الوثائقي التعبيري HD والتحكيم البصري عبر Google AI Studio**، و**حلقة التقييم والتحسين الذاتي في 5 مراحل**، ودعم **Rigby2D**، ومحور **Nano Banana Pro**.
 
 ---
 
