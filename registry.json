@@ -4,19 +4,21 @@
   "hub_url": "https://github.com/axxx503/genius-assistant",
   "raw_base": "https://raw.githubusercontent.com/axxx503/genius-assistant/main/",
   "pro_release": {
-    "latest_version": "2.7.1",
-    "release_date": "2026-12-16",
+    "latest_version": "2.9.0",
+    "release_date": "2026-12-22",
     "download_url": "https://app.gumroad.com/library",
     "product_url": "https://mystique5061.gumroad.com/l/genius-assistant",
     "highlights_ar": [
+      "v2.9.0: مهارة Paper Cut Studio الأصلية (أصول ورقية مولّدة برمجياً من الصفر، عربي RTL كلمة-بكلمة بخط Cairo، وتصدير Alpha Overlay) داخل .agent/skills مع مسارات استدعاء سريعة.",
+      "v2.9.0: طبقة المونتاج الآلي V3 (Auto-Router + مصدّر V1–V4 لـ FilmoraCraft وDaVinci Resolve بصيغ OTIO/FCPXML + شفافية ProRes 4444 وQR Alpha) مع قابلية نقل كاملة عبر GENIUS_WORK_ROOT وGENIUS_CACHE_ROOT.",
       "الاكتشاف التلقائي للتسريع العتادي GPU (NVIDIA / AMD / Intel / macOS / CPU fallback) مع المسار الهجين: مرآة مشروع غير مدمرة داخل EffectCraft بجانب رندر نهائي فائق السرعة عبر GPU.",
-      "تثبيت القواعد الهندسية الـ 7 الثابتة: ثبات الإطار وسنترة الوجوه، تحويل HDR10 التلقائي، ترتيب ترجمة عربية RTL مضمون، فحص لوحة 3x3 قبل الرندر، ومكساج 3 مسارات بـ -14.5 LUFS (VO + صوت بيئي غير موسيقي اختياري + مؤثرات CC0 فقط).",
-      "3 قوالب أسلوب بصرية معيارية قابلة للتبديل حسب نوع الفيديو (retro_noir / modern_tech / localization_reveal) مع التحديث الصامت مدى الحياة."
+      "تثبيت القواعد الهندسية الـ 7 الثابتة: ثبات الإطار وسنترة الوجوه، تحويل HDR10 التلقائي، ترتيب ترجمة عربية RTL مضمون، فحص لوحة 3x3 قبل الرندر، ومكساج 3 مسارات بـ -14.5 LUFS (VO + صوت بيئي غير موسيقي اختياري + مؤثرات CC0 فقط)."
     ],
     "highlights_en": [
+      "v2.9.0: Original clean-room Paper Cut Studio skill (procedural paper assets, zero bundled art, native Arabic RTL with Cairo, Alpha Overlay export) in .agent/skills with quick-start workflows.",
+      "v2.9.0: V3 Auto-Edit Layer (Auto-Router + multi-track V1–V4 FilmoraCraft & DaVinci Resolve OTIO/FCPXML exporter + ProRes 4444 Alpha + QR Alpha) with portable GENIUS_WORK_ROOT / GENIUS_CACHE_ROOT isolation.",
       "Universal GPU Auto-Detect (NVIDIA NVENC / AMD AMF / Intel QSV / macOS VideoToolbox / CPU fallback) + Hybrid Pipeline: editable non-destructive EffectCraft mirror alongside GPU-accelerated final export.",
-      "7 Non-Negotiable Video Engineering Rules: face-centered Rotation=0 framing, automatic HDR10-to-BT.709 tonemapping, verified Arabic RTL kinetic captions, 3x3 Contact Sheet pre-render gate, and -14.5 LUFS 3-stem audio mix (VO + optional non-musical CC0 room-tone + ducked SFX).",
-      "3 Modular Style Presets (retro_noir, modern_tech, localization_reveal) tailored to video genre, plus silent lifetime background updates."
+      "7 Non-Negotiable Video Engineering Rules: face-centered Rotation=0 framing, automatic HDR10-to-BT.709 tonemapping, verified Arabic RTL kinetic captions, 3x3 Contact Sheet pre-render gate, and -14.5 LUFS 3-stem audio mix (VO + optional non-musical CC0 room-tone + ducked SFX)."
     ]
   },
   "modules": [
