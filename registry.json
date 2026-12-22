@@ -4,21 +4,21 @@
   "hub_url": "https://github.com/axxx503/genius-assistant",
   "raw_base": "https://raw.githubusercontent.com/axxx503/genius-assistant/main/",
   "pro_release": {
-    "latest_version": "2.9.0",
+    "latest_version": "2.9.1",
     "release_date": "2026-12-22",
     "download_url": "https://app.gumroad.com/library",
     "product_url": "https://mystique5061.gumroad.com/l/genius-assistant",
     "highlights_ar": [
-      "v2.9.0: مهارة Paper Cut Studio الأصلية (أصول ورقية مولّدة برمجياً من الصفر، عربي RTL كلمة-بكلمة بخط Cairo، وتصدير Alpha Overlay) داخل .agent/skills مع مسارات استدعاء سريعة.",
-      "v2.9.0: طبقة المونتاج الآلي V3 (Auto-Router + مصدّر V1–V4 لـ FilmoraCraft وDaVinci Resolve بصيغ OTIO/FCPXML + شفافية ProRes 4444 وQR Alpha) مع قابلية نقل كاملة عبر GENIUS_WORK_ROOT وGENIUS_CACHE_ROOT.",
-      "الاكتشاف التلقائي للتسريع العتادي GPU (NVIDIA / AMD / Intel / macOS / CPU fallback) مع المسار الهجين: مرآة مشروع غير مدمرة داخل EffectCraft بجانب رندر نهائي فائق السرعة عبر GPU.",
-      "تثبيت القواعد الهندسية الـ 7 الثابتة: ثبات الإطار وسنترة الوجوه، تحويل HDR10 التلقائي، ترتيب ترجمة عربية RTL مضمون، فحص لوحة 3x3 قبل الرندر، ومكساج 3 مسارات بـ -14.5 LUFS (VO + صوت بيئي غير موسيقي اختياري + مؤثرات CC0 فقط)."
+      "v2.9.1: هيكلة جذر نظيفة من 12 عنصراً (7 ملفات + 5 مجلدات): نقل التوثيق الثانوي إلى docs/ وV3_MASTER_HINT.md إلى v3/ وmodule_template.json إلى docs/dev/ مع إزالة التكرار.",
+      "v2.9.1: إصلاح المحدّث التلقائي بإضافة .agent وv3 إلى CORE_UPDATE_PATHS وحذف المراجع الميتة. تنويه: مستخدمو v2.7.1 / v2.9.0 يشغّلون update ثم update --force (أو يحمّلون الـ zip مرة واحدة) لجلب .agent وv3.",
+      "v2.9.1: تثبيت proResProfile 4444 مع بوابة فحص 5-frame Alpha Gate وتساوي الهوامش الأفقية (safeLeft == safeRight) في القوالب العمودية.",
+      "v2.9.0: مهارة Paper Cut Studio الأصلية (أصول ورقية مولّدة برمجياً، عربي RTL بخط Cairo) + طبقة V3 (Auto-Router، V1–V4 OTIO/FCPXML، ProRes 4444 وQR Alpha)."
     ],
     "highlights_en": [
-      "v2.9.0: Original clean-room Paper Cut Studio skill (procedural paper assets, zero bundled art, native Arabic RTL with Cairo, Alpha Overlay export) in .agent/skills with quick-start workflows.",
-      "v2.9.0: V3 Auto-Edit Layer (Auto-Router + multi-track V1–V4 FilmoraCraft & DaVinci Resolve OTIO/FCPXML exporter + ProRes 4444 Alpha + QR Alpha) with portable GENIUS_WORK_ROOT / GENIUS_CACHE_ROOT isolation.",
-      "Universal GPU Auto-Detect (NVIDIA NVENC / AMD AMF / Intel QSV / macOS VideoToolbox / CPU fallback) + Hybrid Pipeline: editable non-destructive EffectCraft mirror alongside GPU-accelerated final export.",
-      "7 Non-Negotiable Video Engineering Rules: face-centered Rotation=0 framing, automatic HDR10-to-BT.709 tonemapping, verified Arabic RTL kinetic captions, 3x3 Contact Sheet pre-render gate, and -14.5 LUFS 3-stem audio mix (VO + optional non-musical CC0 room-tone + ducked SFX)."
+      "v2.9.1: Clean 12-entry package root (7 files + 5 folders): moved secondary docs into docs/, V3_MASTER_HINT.md into v3/, module_template.json into docs/dev/, removed duplicate playbook & AGENT_SETUP.md.",
+      "v2.9.1: Updater fix: added .agent and v3 to CORE_UPDATE_PATHS and removed dead PDF/root doc entries. Note: v2.7.1 / v2.9.0 users should run update then update --force (or download the zip once) to pull .agent and v3.",
+      "v2.9.1: Enforced proResProfile 4444 + 5-frame Alpha Gate (yuva444p12le/yuva444p10le) and symmetric safeLeft == safeRight vertical margins.",
+      "v2.9.0: Original clean-room Paper Cut Studio skill (procedural paper assets, Arabic RTL Cairo) + V3 Auto-Edit Layer (Auto-Router, V1–V4 OTIO/FCPXML, ProRes 4444 & QR Alpha)."
     ]
   },
   "modules": [
